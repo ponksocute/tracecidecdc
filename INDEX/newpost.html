@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Submit Post</title>
+
+  <!-- Fonts + Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="newpost.css">
+</head>
+<body>
+  <div class="container" id="formContainer">
+    <!-- FORM -->
+    <form id="postForm">
+      <p class="subheader">Share Your Voice</p>
+      <p class="subdesc">Your post will be reviewed by the student council before publishing. You can post up to 3 times per week. All posts are anonymous.</p>
+
+      <div class="form-group">
+        <label><i class="fa-solid fa-heading"></i> Topic</label>
+        <input type="text" placeholder="e.g., 'Suggestion for Library Hours'" required>
+      </div>
+
+      <div class="form-group message-group">
+        <label><i class="fa-solid fa-align-left"></i> Message</label>
+        <textarea placeholder="Share your thoughts, suggestions, or concerns..." required></textarea>
+        <button type="button" class="suggest-btn"><i class="fa-solid fa-wand-magic-sparkles"></i> Suggest Topics</button>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fa-solid fa-image"></i> Image (Optional)</label>
+        <div class="upload-box" onclick="document.getElementById('fileInput').click()">
+          <i class="fa-solid fa-cloud-arrow-up"></i>
+          <p>Click to upload an image</p>
+        </div>
+        <input type="file" id="fileInput" accept="image/*" style="display:none">
+        <div class="preview" id="preview"></div>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fa-solid fa-tags"></i> Category</label>
+        <select required>
+          <option>School</option>
+          <option>Events</option>
+          <option>Office</option>
+          <option>Teachers</option>
+          <option>Staff</option>
+          <option>Students</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label><i class="fa-solid fa-eye"></i> Post Visibility</label>
+        <select required>
+          <option>Public</option>
+          <option>Private</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn"><i class="fa-solid fa-paper-plane"></i> Submit</button>
+    </form>
+
+    <!-- SUCCESS -->
+    <div class="success-message" id="successMessage">
+      <i class="fa-solid fa-circle-check"></i>
+      <p>Your post has been submitted successfully!</p>
+    </div>
+  </div>
+
+  <!-- External JS -->
+  <script src="newpost.js"></script>
+</body>
+</html>
